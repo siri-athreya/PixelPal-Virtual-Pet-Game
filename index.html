@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f7d9e8" />
+  <title>PixelPal — Your tiny bestie</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="PixelPal home"><span class="brand-icon">✿</span> PIXELPAL</a>
+      <div class="top-actions">
+        <div class="coin-pill"><span>🪙</span><strong id="coinCount">30</strong></div>
+        <button class="icon-btn" id="soundBtn" aria-label="Toggle sound" title="Sound on/off">♫</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="intro">
+        <div>
+          <p class="eyebrow">YOUR LITTLE CORNER OF THE INTERNET</p>
+          <h1>A tiny friend.<br><span>A big responsibility.</span></h1>
+          <p class="subhead">Take care of your PixelPal. They have absolutely no idea how the real world works. ♡</p>
+        </div>
+        <div class="day-stamp"><span>DAY</span><strong id="dayCount">01</strong><small>TOGETHER</small></div>
+      </section>
+
+      <section class="game-grid">
+        <div class="pet-card panel">
+          <div class="card-heading">
+            <div><p class="eyebrow">CURRENTLY OBSESSED WITH YOU</p><h2 id="petNameHeading">Mochi</h2></div>
+            <button class="text-btn" id="renameBtn">✎ rename</button>
+          </div>
+          <div class="scene" id="scene">
+            <div class="sun"></div><div class="cloud cloud-one"></div><div class="cloud cloud-two"></div>
+            <div class="sparkle sparkle-one">✦</div><div class="sparkle sparkle-two">✧</div>
+            <div class="pet-wrap">
+              <div class="pet-speech" id="petSpeech">hiii bestie!!</div>
+              <div class="pet" id="pet" role="img" aria-label="Your pixel pet">
+                <div class="ear ear-left"></div><div class="ear ear-right"></div>
+                <div class="pet-face"><span class="eye eye-left"></span><span class="eye eye-right"></span><span class="cheek cheek-left"></span><span class="cheek cheek-right"></span><span class="mouth"></span></div>
+                <div class="pet-body"></div><div class="paw paw-left"></div><div class="paw paw-right"></div>
+              </div>
+              <div class="shadow"></div>
+            </div>
+            <div class="scene-floor"></div>
+            <div class="scene-caption"><span>♡</span> just two besties existing <span>♡</span></div>
+          </div>
+          <div class="pet-meta">
+            <div><span class="meta-label">NAME</span><strong id="petNameMeta">Mochi</strong></div>
+            <div><span class="meta-label">SPECIES</span><strong id="speciesMeta">Marshmallow cat</strong></div>
+            <div><span class="meta-label">LEVEL</span><strong id="levelMeta">01</strong></div>
+          </div>
+          <div class="actions">
+            <button class="action-btn feed" id="feedBtn"><span>🍓</span><b>Feed</b><small>+ hunger</small></button>
+            <button class="action-btn play" id="playBtn"><span>🧸</span><b>Play</b><small>+ happiness</small></button>
+            <button class="action-btn clean" id="cleanBtn"><span>🫧</span><b>Clean</b><small>+ hygiene</small></button>
+            <button class="action-btn sleep" id="sleepBtn"><span>🌙</span><b>Nap</b><small>+ energy</small></button>
+          </div>
+        </div>
+
+        <aside class="side-column">
+          <div class="panel stats-panel">
+            <div class="card-heading"><div><p class="eyebrow">THE VITALS</p><h2>How's my baby?</h2></div><span class="heart">♥</span></div>
+            <div class="stat-row"><div class="stat-title"><span>🍓 Hunger</span><b id="hungerValue">78%</b></div><div class="meter"><div class="meter-fill hunger-fill" id="hungerBar"></div></div></div>
+            <div class="stat-row"><div class="stat-title"><span>💗 Happiness</span><b id="happinessValue">86%</b></div><div class="meter"><div class="meter-fill happiness-fill" id="happinessBar"></div></div></div>
+            <div class="stat-row"><div class="stat-title"><span>🫧 Hygiene</span><b id="hygieneValue">72%</b></div><div class="meter"><div class="meter-fill hygiene-fill" id="hygieneBar"></div></div></div>
+            <div class="stat-row"><div class="stat-title"><span>⚡ Energy</span><b id="energyValue">90%</b></div><div class="meter"><div class="meter-fill energy-fill" id="energyBar"></div></div></div>
+            <p class="stats-note" id="statusNote">All is well in the tiny universe.</p>
+          </div>
+
+          <div class="panel inventory-panel">
+            <div class="card-heading"><div><p class="eyebrow">LITTLE TREATS</p><h2>Shop the vibes</h2></div><span>🛍️</span></div>
+            <div class="shop-item"><div class="item-emoji">🍪</div><div class="item-info"><b>Cookie</b><small>A lil snack for your pal</small></div><strong>8 🪙</strong><button class="buy-btn" data-item="cookie">Buy</button></div>
+            <div class="shop-item"><div class="item-emoji">🎀</div><div class="item-info"><b>Pretty bow</b><small>Instant main character</small></div><strong>15 🪙</strong><button class="buy-btn" data-item="bow">Buy</button></div>
+            <div class="shop-item"><div class="item-emoji">🧶</div><div class="item-info"><b>Yarn ball</b><small>Maximum silly mode</small></div><strong>10 🪙</strong><button class="buy-btn" data-item="yarn">Buy</button></div>
+            <p class="inventory-note" id="inventoryNote">You have 30 coins. Spend responsibly-ish.</p>
+          </div>
+        </aside>
+      </section>
+
+      <section class="bottom-grid">
+        <div class="panel milestones">
+          <div class="card-heading"><div><p class="eyebrow">THE LORE SO FAR</p><h2>Our little milestones</h2></div><span>📸</span></div>
+          <div class="milestone-list" id="milestoneList">
+            <div class="milestone"><span>🌱</span><div><b>Day one, bestie</b><small>You met your tiny companion.</small></div><em>UNLOCKED</em></div>
+            <div class="milestone locked"><span>⭐</span><div><b>Level 3</b><small>Keep caring for your pal.</small></div><em>LOCKED</em></div>
+            <div class="milestone locked"><span>💞</span><div><b>Besties for 7 days</b><small>Seven days of being iconic.</small></div><em>LOCKED</em></div>
+          </div>
+        </div>
+        <div class="panel diary">
+          <div class="card-heading"><div><p class="eyebrow">A MESSAGE FROM YOUR PAL</p><h2>Today's tiny thought</h2></div><span>💌</span></div>
+          <blockquote id="diaryQuote">“I don't know what taxes are, but I know you are my favourite person.”</blockquote>
+          <button class="text-btn" id="newThoughtBtn">another thought ↗</button>
+        </div>
+      </section>
+      <footer>MADE WITH ♡ AND A QUESTIONABLE AMOUNT OF PIXEL DUST <span>PIXELPAL v1.0</span></footer>
+    </main>
+  </div>
+
+  <dialog id="nameDialog" class="name-dialog">
+    <form method="dialog" id="nameForm">
+      <p class="eyebrow">NEW BESTIE, WHO DIS?</p><h2>Name your pal</h2>
+      <input id="nameInput" maxlength="14" placeholder="e.g. Mochi" autocomplete="off" />
+      <div class="dialog-actions"><button class="text-btn" value="cancel">Cancel</button><button class="primary-btn" id="saveNameBtn" value="save">That's the one ♡</button></div>
+    </form>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
